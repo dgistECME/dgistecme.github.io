@@ -1,41 +1,55 @@
+# source: professor's patent export, 2026-11-30
 international:
 - number: 3
-  raw: "DC POWER GENERATION DEVICE USING CONDUCTIVE POLYMER GEL AND METHOD THEREOF, 박효식, 이주혁, No. 2025254427 (PCT, 2025.12.11)"
-  registration: "2025254427"
+  title: "DC POWER GENERATION DEVICE USING CONDUCTIVE POLYMER GEL AND METHOD THEREOF"
+  inventors: "박효식, 이주혁"
+  id: "PCT 2025254427 · 2025.12.11"
 - number: 2
-  raw: "SOLAR PANEL SELF-CLEANING DEVICE AND METHOD, 허민수, 이주혁, No. 2024048936 (PCT, 2024.03.07)"
-  registration: "2024048936"
+  title: "SOLAR PANEL SELF-CLEANING DEVICE AND METHOD"
+  inventors: "허민수, 이주혁"
+  id: "PCT 2024048936 · 2024.03.07"
 - number: 1
-  raw: "ANTI-STATIC DEVICE AND METHOD FOR PREVENTING GENERATION OF STATIC ELECTRICITY BY USING ENERGY-GENERATING ELEMENT, 이철재, 이주혁, No. 2022215884 (PCT, 2022.10.13)"
-  registration: "2022215884"
+  title: "ANTI-STATIC DEVICE AND METHOD FOR PREVENTING GENERATION OF STATIC ELECTRICITY BY USING ENERGY-GENERATING ELEMENT"
+  inventors: "이철재, 이주혁"
+  id: "PCT 2022215884 · 2022.10.13"
 domestic:
 - number: 10
-  raw: "이온성 폴리우레탄 기반 자가치유 및 생분해성 마찰전기 나노발전소자, 이주혁, 주현서, 등록번호:10-2957371"
-  registration: "10-2957371"
+  title: "이온성 폴리우레탄 기반 자가치유 및 생분해성 마찰전기 나노발전소자"
+  inventors: "이주혁, 주현서"
+  id: "KR 10-2957371 · 2026.04.22 등록"
 - number: 9
-  raw: "바이오 압전층의 제조 방법, 이를 이용하여 제조된 바이오 압전층, 압전 발전 소자의 제조 방법 및 이를 이용하여 제조된 압전 발전 소자, 이주혁, 류연경, 등록번호:10-2919321"
-  registration: "10-2919321"
+  title: "바이오 압전층의 제조 방법, 이를 이용하여 제조된 바이오 압전층, 압전 발전 소자의 제조 방법 및 이를 이용하여 제조된 압전 발전 소자"
+  inventors: "이주혁, 류연경"
+  id: "KR 10-2919321 · 2026.01.23 등록"
 - number: 8
-  raw: "마찰 대전 터치 센서, 마찰 대전 터치 센서의 구동 방법, 및 전자 기기, 이주혁, 박효식, 등록번호:10-2918140"
-  registration: "10-2918140"
+  title: "마찰 대전 터치 센서, 마찰 대전 터치 센서의 구동 방법, 및 전자 기기"
+  inventors: "이주혁, 박효식"
+  id: "KR 10-2918140 · 2026.01.22 등록"
 - number: 7
-  raw: "바이오 압전층, 바이오 압전층의 제조 방법, 이를 포함하는 압전 발전 소자 및 압전 발전 소자의 제조 방법, 연지민, 이주혁, 등록번호:10-2859788"
-  registration: "10-2859788"
+  title: "바이오 압전층, 바이오 압전층의 제조 방법, 이를 포함하는 압전 발전 소자 및 압전 발전 소자의 제조 방법"
+  inventors: "연지민, 이주혁"
+  id: "KR 10-2859788 · 2025.09.10 등록"
 - number: 6
-  raw: "태양 전지판 자가 세정 장치 및 방법, 허민수, 이주혁, 등록번호:10-2836950"
-  registration: "10-2836950"
+  title: "태양 전지판 자가 세정 장치 및 방법"
+  inventors: "허민수, 이주혁"
+  id: "KR 10-2836950 · 2025.07.17 등록"
 - number: 5
-  raw: "포르피린 소재에 기반하는 압전소자 및 그 제조방법, 김예린, 이주혁, 등록번호:10-2776544"
-  registration: "10-2776544"
+  title: "포르피린 소재에 기반하는 압전소자 및 그 제조방법"
+  inventors: "김예린, 이주혁"
+  id: "KR 10-2776544 · 2025.02.27 등록"
 - number: 4
-  raw: "마찰 대전 나노 발전기, 이의 제조 방법, 및 이를 포함하는 웨어러블 장치, 배진우, 박효식, 오승주, 이주혁, 등록번호:10-2718708"
-  registration: "10-2718708"
+  title: "마찰 대전 나노 발전기, 이의 제조 방법, 및 이를 포함하는 웨어러블 장치"
+  inventors: "배진우, 박효식, 오승주, 이주혁"
+  id: "KR 10-2718708 · 2024.10.14 등록"
 - number: 3
-  raw: "생분해성 폴리우레탄 기반 마찰전기 나노발전소자, 이주혁, 주현서, 등록번호:10-2711751"
-  registration: "10-2711751"
+  title: "생분해성 폴리우레탄 기반 마찰전기 나노발전소자"
+  inventors: "이주혁, 주현서"
+  id: "KR 10-2711751 · 2024.09.25 등록"
 - number: 2
-  raw: "발전 기능을 가지는 전자스텐트, 이주혁, 등록번호:10-2680581"
-  registration: "10-2680581"
+  title: "발전 기능을 가지는 전자스텐트"
+  inventors: "이주혁"
+  id: "KR 10-2680581 · 2024.06.27 등록"
 - number: 1
-  raw: "에너지 발전 소자를 이용하여 정전기 발생을 방지하는 정전기 방지 장치 및 방법, 이주혁, 이철재, 등록번호:10-2520769"
-  registration: "10-2520769"
+  title: "에너지 발전 소자를 이용하여 정전기 발생을 방지하는 정전기 방지 장치 및 방법"
+  inventors: "이주혁, 이철재"
+  id: "KR 10-2520769 · 2023.04.07 등록"
