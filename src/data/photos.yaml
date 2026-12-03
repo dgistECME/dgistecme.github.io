@@ -1,6 +1,15 @@
 profile_image: aa3702_1f90535526244a0d99c2ea619b933cb5~mv2.jpg
 posts:
 - year: 2026
+  date: 2026.12.03
+  caption: Happy Birthday, Dr. Pin Zhao!
+  tags: '#생일축하드립니다🎉 #HappyBirthday'
+  images:
+  - uri: 261203-zhao-1.webp
+    alt: Pin Zhao 박사님 생일
+  - uri: 261203-zhao-2.webp
+    alt: Pin Zhao 박사님 생일
+- year: 2026
   date: 2026.08.14
   caption: 김리하 석사와 엄주연 학사의 졸업을 축하합니다!
   tags: '#척척석사&학사'
