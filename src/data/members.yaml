@@ -35,21 +35,21 @@
     position: MS/Ph.D integrated Course (2022.09~)
     education:
     - B.S., University of Ghana
-    research_field: Piezoelectric / Triboelectric Nanogenrator
+    research_field: Triboelectric Nanogenerator
     email: geraldgsk@dgist.ac.kr
     photo: aa3702_40b9bf9061234a8a93c399fc25bf0cc1~mv2.jpg
   - name: Jimin Yeon
     position: MS/Ph.D integratedCourse(2023.03~)
     education:
     - B.S., Dongguk University
-    research_field: Biomolecular Piezoelectric Materials
+    research_field: Piezoelectric Materials
     email: jmyeon1025@dgist.ac.kr
     photo: aa3702_205e5a6dbd034996ba48d8e30196c04d~mv2.jpg
   - name: Yeonkyeong Ryu
     position: MS/Ph.D integratedCourse (2023.09~)
     education:
     - B.S., School of Basic Science, DGIST
-    research_field: Piezoelectric Materials
+    research_field: Biomolecular Piezoelectric Materials
     email: dusrud214@dgist.ac.kr
     photo: aa3702_c41cb4eca9a84d588c6db4d74a86ba21~mv2.jpg
   - name: Tijani Okanlawon Ibrahim
@@ -80,6 +80,13 @@
     research_field: Triboelectric Materials
     email: mwkwon@dgist.ac.kr
     photo: aa3702_9817a262723440ba8d7de2cae25282ab~mv2.jpg
+  - name: Jinsung Choi
+    position: MS/Ph.D integrated Course (2025.09~)
+    education:
+    - B.S., Seoul National University of Science and Technology
+    research_field: Energy Harvesting & Sensing Applications
+    email: ji091300@dgist.ac.kr
+    photo: aa3702_093877c48f5140cf8959011163789f38~mv2.jpg
   - name: Juyeon Eom
     position: B.S./MS integrated Course (2025.09~)
     education:
@@ -87,13 +94,6 @@
     research_field: Triboelectric Nanogenerator
     email: jyeom@dgist.ac.kr
     photo: aa3702_2247c4b606964df8884a3cfb19ef60dd~mv2.jpg
-  - name: Jinsung Choi
-    position: MS/Ph.D integrated Course (2025.09~)
-    education:
-    - B.S., Seoul National University of Science and Technology
-    research_field: Triboelectric Materials
-    email: ji091300@dgist.ac.kr
-    photo: aa3702_093877c48f5140cf8959011163789f38~mv2.jpg
   - name: Sunghoon Bae
     position: Master Course (2026.03~)
     education:
