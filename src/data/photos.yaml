@@ -1,6 +1,28 @@
 profile_image: aa3702_1f90535526244a0d99c2ea619b933cb5~mv2.jpg
 posts:
 - year: 2026
+  date: 2026.12.06
+  caption: 권민우 학생의 생일을 축하합니다!!
+  tags: '#생일축하합니당🎉'
+  images:
+  - uri: 261206-kwon-1.webp
+    alt: 권민우 학생 생일
+  - uri: 261206-kwon-2.webp
+    alt: 권민우 학생 생일
+  - uri: 261206-kwon-3.webp
+    alt: 권민우 학생 생일
+- year: 2026
+  date: 2026.12.06
+  caption: Happy Birthday, TJ!
+  tags: '#생일축하합니당🎉 #HappyBirthday'
+  images:
+  - uri: 261206-tj-1.webp
+    alt: Tijani Okanlawon Ibrahim (TJ) birthday
+  - uri: 261206-tj-2.webp
+    alt: Tijani Okanlawon Ibrahim (TJ) birthday
+  - uri: 261206-tj-3.webp
+    alt: Tijani Okanlawon Ibrahim (TJ) birthday
+- year: 2026
   date: 2026.12.03
   caption: Happy Birthday, Dr. Pin Zhao!
   tags: '#생일축하드립니다🎉 #HappyBirthday'
