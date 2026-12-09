@@ -76,7 +76,7 @@ const no = (i: number) => String(i + 1).padStart(2, '0');
             {news.slice(0, 6).map((n: any) => <li><span class="d">{n.date}</span><span>{n.text}</span></li>)}
           </ul>
           {news.length > 6 && (
-            <details class="more">
+            <details class="news-more">
               <summary><span class="o">View all news ({news.length}) ↓</span><span class="c">Show less ↑</span></summary>
               <ul class="newslist">
                 {news.slice(6).map((n: any) => <li><span class="d">{n.date}</span><span>{n.text}</span></li>)}
