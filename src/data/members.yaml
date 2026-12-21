@@ -117,27 +117,6 @@
     photo: 79f5b2_f099c5a381d64c0692adc7ed480671df~mv2.jpg
 - section: Undergraduate
   members:
-  - name: Yongsoo Yang
-    position: Undergraduate researcher (2026.06~)
-    education:
-    - Undergraduate student, DGIST
-    research_field: Triboelectric Nanogenerator
-    email: diddydtn11@dgist.ac.kr
-    photo: 79f5b2_68d4bdd53bda42bea644cd0f446f5318~mv2.jpg
-  - name: Junghyuk Park
-    position: Undergraduate researcher (2026.06~)
-    education:
-    - Undergraduate student, DGIST
-    research_field: Triboelectric Materials
-    email: parkjeonghyuk@dgist.ac.kr
-    photo: 79f5b2_fcdf92da552943838349e166987169e2~mv2.png
-  - name: Jinhwan Park
-    position: Undergraduate researcher (2026.09~)
-    education:
-    - Undergraduate student, DGIST
-    research_field: Triboelectric Nanogenerator
-    email: pigjh5555@dgist.ac.kr
-    photo: member-jinhwan-park.webp
   - name: Sangyun Kim
     position: Undergraduate researcher
     education:
@@ -152,6 +131,27 @@
     photo: member-jihoo-jung.webp
 - section: UGRP (Undergraduate Group Research Program)
   members:
+  - name: Yongsoo Yang
+    position: UGRP Researcher (2026.06~)
+    education:
+    - Undergraduate student, DGIST
+    research_field: Triboelectric Nanogenerator
+    email: diddydtn11@dgist.ac.kr
+    photo: 79f5b2_68d4bdd53bda42bea644cd0f446f5318~mv2.jpg
+  - name: Junghyuk Park
+    position: UGRP Researcher (2026.06~)
+    education:
+    - Undergraduate student, DGIST
+    research_field: Triboelectric Materials
+    email: parkjeonghyuk@dgist.ac.kr
+    photo: 79f5b2_fcdf92da552943838349e166987169e2~mv2.png
+  - name: Jinhwan Park
+    position: UGRP Researcher (2026.09~)
+    education:
+    - Undergraduate student, DGIST
+    research_field: Triboelectric Nanogenerator
+    email: pigjh5555@dgist.ac.kr
+    photo: member-jinhwan-park.webp
   - name: Seokjin Kim
     position: UGRP Researcher
     education:
