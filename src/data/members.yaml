@@ -138,3 +138,23 @@
     research_field: Triboelectric Nanogenerator
     email: pigjh5555@dgist.ac.kr
     photo: member-jinhwan-park.webp
+  - name: Sangyun Kim
+    position: Undergraduate researcher
+    education:
+    - Undergraduate student, DGIST
+    email: rlatkddbsapf@dgist.ac.kr
+    photo: member-sangyun-kim.webp
+  - name: Jihoo Jung
+    position: Undergraduate researcher
+    education:
+    - Undergraduate student, DGIST
+    email: jhjung0323@dgist.ac.kr
+    photo: member-jihoo-jung.webp
+- section: UGRP (Undergraduate Group Research Program)
+  members:
+  - name: Seokjin Kim
+    position: UGRP Researcher
+    education:
+    - Undergraduate student, DGIST
+    email: ksj18@dgist.ac.kr
+    photo: member-seokjin-kim.webp
