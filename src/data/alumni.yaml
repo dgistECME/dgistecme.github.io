@@ -33,12 +33,12 @@ graduates:
   name_en: Yerin Kim
   degree: M.S.
   graduated: '23.08'
-  affiliation: 현대자동차
+  affiliation: SK Hynix
 - name_ko: 김유석
   name_en: Yuseok Kim
   degree: M.S.
   graduated: '23.02'
-  affiliation: null
+  affiliation: 한국재료연구원
 - name_ko: 허민수
   name_en: Minsu Heo
   degree: M.S.
@@ -63,7 +63,7 @@ graduates:
   name_en: Daeyoeng Kim
   degree: M.S.
   graduated: '21.02'
-  affiliation: 다이텍연구원
+  affiliation: KENTECH 박사과정
 ugrp:
 - year: 2026
   names:
