@@ -3,6 +3,8 @@ import Base from '../layouts/Base.astro';
 import p from '../data/professor.yaml';
 import { img } from '../lib/img';
 const header: string[] = p.header_lines.slice(1);
+// an entry is one line, or [first line, ...continuation lines] under one bullet
+const lines = (e: string | string[]) => ([] as string[]).concat(e);
 ---
 <Base title="Prof. Ju-Hyuck Lee (이주혁 교수)" eyebrow="Professor" heading="Ju-Hyuck Lee" sub="이주혁 · Associate Professor, Department of Energy Science & Engineering, DGIST" description="이주혁 (Ju-Hyuck Lee) 교수 — DGIST 에너지공학과 부교수, ECME LAB 지도교수. 학력, 경력, 연구 분야, 수상 내역.">
   <main class="wrap">
@@ -14,9 +16,9 @@ const header: string[] = p.header_lines.slice(1);
           {header.map((l) => <>{l.includes('@') ? <a href={`mailto:${p.email}`}>{l}</a> : l}<br /></>)}
         </p>
         <h3>Education</h3>
-        <ul>{p.education.map((l: string) => <li>{l}</li>)}</ul>
+        <ul>{p.education.map((e: any) => <li>{lines(e).map((l, i) => i ? <span class="sub">{l}</span> : l)}</li>)}</ul>
         <h3>Professional Experience</h3>
-        <ul>{p.experience.map((l: string) => <li>{l}</li>)}</ul>
+        <ul>{p.experience.map((e: any) => <li>{lines(e).map((l, i) => i ? <span class="sub">{l}</span> : l)}</li>)}</ul>
         <h3>Research Interest</h3>
         <ul>{p.research_interest.map((l: string) => <li>{l}</li>)}</ul>
         <h3>Honors, Awards and Activities</h3>

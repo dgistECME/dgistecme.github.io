@@ -195,6 +195,8 @@ h3 { font-size: 1.15rem; letter-spacing: -0.01em; }
 .cv h3 { margin-top: 2rem; padding-bottom: .4rem; border-bottom: 1px solid var(--c-line); font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; color: var(--c-accent-deep); }
 .cv ul { padding-left: 1.1rem; margin: .5rem 0; }
 .cv li { margin: .3rem 0; }
+.cv li .sub { display: block; color: var(--c-muted, #64748b); font-size: .92em; }
+.cv li:has(.sub) { margin-bottom: .7rem; }
 
 /* ---- Members ---- */
 .members h2 { font-size: .8rem; letter-spacing: .24em; text-transform: uppercase; color: var(--c-accent-deep); margin: 3rem 0 1.25rem; padding-bottom: .5rem; border-bottom: 1px solid var(--c-line); }

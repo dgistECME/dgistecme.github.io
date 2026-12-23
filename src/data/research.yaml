@@ -8,11 +8,9 @@ banner:
   - Piezoelectric Nanogenerator
   - Triboelectric Nanogenerator
 topics:
-- title: Energy Harvesting Technology
+- title: Energy Harvesting for Self-Powered Electronics
   images: []
   body: |-
-    Energy Conversion From Waste Energy into Electrical Energy for Battery-Free Self Powered Electronics
-
     We are investigating novel energy generation technology such as piezoelectric and triboelectric energy generator for self-powered small electronics system. Recently, the number of small & portable electronics is rapidly increasing for health care monitoring system, wearable device and sensors for IoT system. However, all of these electronics energy source are battery which has certain life span whether it can rechargeable or not. Due to its limited life time, battery is replaced by person one by one. However, it is impossible to check all battery on time. Therefore, the demand and interest of self-powered electronics are increasing.
 - title: Synthesis of Functional Polymers
   images:

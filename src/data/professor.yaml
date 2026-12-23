@@ -8,19 +8,19 @@ header_lines:
 - 'E-mail: jhlee85@dgist.ac.kr'
 email: jhlee85@dgist.ac.kr
 education:
-- Ph.D. SKKU Advanced Institute of Nano Technology, Sungkyunkwan University, Korea, 2016
-- '(Advisor : Prof. Sang-Woo Kim)'
+- - Ph.D. SKKU Advanced Institute of Nano Technology, Sungkyunkwan University, Korea, 2016
+  - '(Advisor : Prof. Sang-Woo Kim)'
 - B.S. Materials Science and Engineering, Sungkyunkwan University, Korea, 2011
 experience:
-- '2023 - Present : Associate Professor'
-- Department of Energy Science & Engineering
-- Daegu Gyeongbuk Institute of Science & Technology (DGIST), Daegu, Korea
-- '2018 - 2023 : Assistant Professor'
-- Department of Energy Science & Engineering
-- Daegu Gyeongbuk Institute of Science & Technology (DGIST), Daegu, Korea
-- '2016 - 2018 : Post Doctor'
-- Department of Bioengineering, University of California, Berkeley, USA
-- Biological Systems and Engineering Division, Lawrence Berkeley National Laboratory, Berkeley, USA
+- - '2023 - Present : Associate Professor'
+  - Department of Energy Science & Engineering
+  - Daegu Gyeongbuk Institute of Science & Technology (DGIST), Daegu, Korea
+- - '2018 - 2023 : Assistant Professor'
+  - Department of Energy Science & Engineering
+  - Daegu Gyeongbuk Institute of Science & Technology (DGIST), Daegu, Korea
+- - '2016 - 2018 : Post Doctor'
+  - Department of Bioengineering, University of California, Berkeley, USA
+  - Biological Systems and Engineering Division, Lawrence Berkeley National Laboratory, Berkeley, USA
 research_interest:
 - Synthesis of Functional Nanomaterials
 - Design and Development of high-performance Piezoelectric and Triboelectric Energy Generator

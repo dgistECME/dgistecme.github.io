@@ -8,7 +8,6 @@ const [photoPiezo, photoTribo, iconPiezo, iconTribo] = r.banner.images;
   <main class="wrap">
     {r.topics.map((t: any, i: number) => {
       const paras: string[] = t.body.split('\n\n');
-      const lead = i === 0 && paras.length > 1 ? paras.shift() : null;
       return (
         <section class="topic" id={`topic-${i + 1}`}>
           <figure>
@@ -23,7 +22,6 @@ const [photoPiezo, photoTribo, iconPiezo, iconTribo] = r.banner.images;
           </figure>
           <div class="text">
             <h2>{t.title}</h2>
-            {lead && <p class="lead">{lead}</p>}
             {paras.map((p) => <p>{p}</p>)}
           </div>
         </section>
