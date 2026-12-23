@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="1600" height="760" font-family="Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="pz" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0e7ff"/><stop offset="1" stop-color="#c7d2fe"/>
+    </linearGradient>
+    <linearGradient id="el" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2e8f0"/><stop offset="1" stop-color="#94a3b8"/>
+    </linearGradient>
+    <marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#8b5cf6"/>
+    </marker>
+    <marker id="ac" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#3b82f6"/>
+    </marker>
+  </defs>
+  <rect width="800" height="380" rx="16" fill="#f8fafc"/>
+  <line x1="400" y1="30" x2="400" y2="350" stroke="#e2e8f0" stroke-width="2"/>
+
+  <!-- Piezoelectric -->
+  <text x="200" y="40" text-anchor="middle" font-size="20" font-weight="800" fill="#0f172a">Piezoelectric</text>
+  <text x="200" y="62" text-anchor="middle" font-size="13" fill="#64748b">strain aligns dipoles → charge on electrodes</text>
+  <path d="M200 82v34" stroke="#8b5cf6" stroke-width="6" stroke-linecap="round" marker-end="url(#ah)"/>
+  <text x="222" y="104" font-size="13" font-weight="700" fill="#8b5cf6">F</text>
+  <rect x="80" y="134" width="240" height="14" rx="3" fill="url(#el)"/>
+  <rect x="80" y="148" width="240" height="66" fill="url(#pz)"/>
+  <rect x="80" y="214" width="240" height="14" rx="3" fill="url(#el)"/>
+  <g stroke="#8b5cf6" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)">
+    <path d="M108 202v-40"/><path d="M144 202v-40"/><path d="M180 202v-40"/><path d="M216 202v-40"/><path d="M252 202v-40"/><path d="M288 202v-40"/>
+  </g>
+  <path d="M320 141h30v150h-110" fill="none" stroke="#3b82f6" stroke-width="2.5"/>
+  <path d="M320 221h12" fill="none" stroke="#3b82f6" stroke-width="2.5"/>
+  <path d="M160 291h-110v-70h30" fill="none" stroke="#3b82f6" stroke-width="2.5"/>
+  <circle cx="200" cy="291" r="22" fill="#fff" stroke="url(#g)" stroke-width="3"/>
+  <path d="M190 291l6 6 12-14" fill="none" stroke="#8b5cf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M350 230v34" stroke="#3b82f6" stroke-width="2.5" marker-end="url(#ac)"/>
+  <text x="200" y="338" text-anchor="middle" font-size="13" fill="#64748b">P(VDF-TrFE) · ZnSnO₃ · MoS₂ · diphenylalanine · glycine</text>
+
+  <!-- Triboelectric -->
+  <text x="600" y="40" text-anchor="middle" font-size="20" font-weight="800" fill="#0f172a">Triboelectric</text>
+  <text x="600" y="62" text-anchor="middle" font-size="13" fill="#64748b">contact · separation → induced current</text>
+  <path d="M520 92v34" stroke="#8b5cf6" stroke-width="6" stroke-linecap="round" marker-end="url(#ah)" marker-start="url(#ah)"/>
+  <rect x="480" y="134" width="240" height="14" rx="3" fill="url(#el)"/>
+  <rect x="480" y="148" width="240" height="26" fill="#dbeafe"/>
+  <g font-size="16" font-weight="800" fill="#3b82f6" text-anchor="middle">
+    <text x="508" y="168">+</text><text x="548" y="168">+</text><text x="588" y="168">+</text><text x="628" y="168">+</text><text x="668" y="168">+</text><text x="704" y="168">+</text>
+  </g>
+  <rect x="480" y="190" width="240" height="26" fill="#ede9fe"/>
+  <g font-size="16" font-weight="800" fill="#8b5cf6" text-anchor="middle">
+    <text x="508" y="209">−</text><text x="548" y="209">−</text><text x="588" y="209">−</text><text x="628" y="209">−</text><text x="668" y="209">−</text><text x="704" y="209">−</text>
+  </g>
+  <rect x="480" y="216" width="240" height="14" rx="3" fill="url(#el)"/>
+  <path d="M720 141h30v150h-110" fill="none" stroke="#3b82f6" stroke-width="2.5"/>
+  <path d="M560 291h-110v-68h30" fill="none" stroke="#3b82f6" stroke-width="2.5"/>
+  <circle cx="600" cy="291" r="22" fill="#fff" stroke="url(#g)" stroke-width="3"/>
+  <path d="M590 291l6 6 12-14" fill="none" stroke="#8b5cf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M750 230v34" stroke="#3b82f6" stroke-width="2.5" marker-end="url(#ac)"/>
+  <text x="600" y="338" text-anchor="middle" font-size="13" fill="#64748b">PDMS · PVC-gel · polyelectrolytes · M13 virus</text>
+</svg>

@@ -14,7 +14,7 @@ export function img(uri: string | null | undefined, size: 'full' | 'thumb' = 'fu
   const stem = stems[uri];
   if (stem) return `${at(stem)}/img/${size}/${stem}.webp`;
   // plain filename added by hand (e.g. "hong.jpg") -> served as-is from public/img/<size>/
-  if (/\.(webp|jpe?g|png|gif|avif)$/i.test(uri)) return `${base}/img/${size}/${uri}`;
+  if (/\.(webp|jpe?g|png|gif|avif|svg)$/i.test(uri)) return `${base}/img/${size}/${uri}`;
   return undefined;
 }
 

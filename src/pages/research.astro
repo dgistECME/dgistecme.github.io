@@ -2,23 +2,26 @@
 import Base from '../layouts/Base.astro';
 import r from '../data/research.yaml';
 import { img } from '../lib/img';
-const [photoPiezo, photoTribo, iconPiezo, iconTribo] = r.banner.images;
 ---
 <Base title="Research Interest" eyebrow="Research" heading="Five directions, one goal." sub="Materials, devices and AI methods that turn ambient motion into usable power.">
+  <Fragment slot="head">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/css/glightbox.min.css" />
+  </Fragment>
   <main class="wrap">
     {r.topics.map((t: any, i: number) => {
       const paras: string[] = t.body.split('\n\n');
       return (
         <section class="topic" id={`topic-${i + 1}`}>
           <figure>
-            {i === 0 ? (
-              <div class="rbanner">
-                <div><img src={img(photoPiezo)} alt="" /><div>{r.banner.labels[0]}</div><img src={img(iconPiezo)} alt="" style="max-height:130px;margin:0 auto" /></div>
-                <div><img src={img(photoTribo)} alt="" /><div>{r.banner.labels[1]}</div><img src={img(iconTribo)} alt="" style="max-height:130px;margin:0 auto" /></div>
-              </div>
-            ) : (
-              t.images.map((u: string) => <img src={img(u)} alt={t.title} />)
-            )}
+            <img class="hero" src={img(t.hero)} alt={t.title} width="1344" height="756" loading={i ? 'lazy' : undefined} />
+            <div class="rgallery">
+              {t.gallery.map((g: any) => (
+                <a href={img(g.img)} class="glightbox" data-gallery={`topic-${i + 1}`} data-description={g.url ? `${g.caption} · <a href="${g.url}" target="_blank" rel="noopener">View paper ↗</a>` : g.caption}>
+                  <img src={img(g.img)} alt={g.caption} loading="lazy" />
+                </a>
+              ))}
+            </div>
+            <figcaption>Illustration generated with AI · tiles from our papers, click to enlarge</figcaption>
           </figure>
           <div class="text">
             <h2>{t.title}</h2>
@@ -28,6 +31,8 @@ const [photoPiezo, photoTribo, iconPiezo, iconTribo] = r.banner.images;
       );
     })}
   </main>
+  <script is:inline src="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/js/glightbox.min.js"></script>
+  <script is:inline>GLightbox({ selector: '.glightbox' });</script>
   <script is:inline>
     // Images above the target load late and push it down: land on the topic again once they are in.
     if (location.hash) addEventListener('load', () => document.querySelector(location.hash)?.scrollIntoView({ behavior: 'instant' }));
