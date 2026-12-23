@@ -226,15 +226,13 @@ h3 { font-size: 1.15rem; letter-spacing: -0.01em; }
 .topic p { color: var(--c-muted); }
 .topic .lead { color: var(--c-text); font-weight: 700; }
 .topic figure img { background: #fff; border: 1px solid var(--c-line); }
-.topic .hero { width: 100%; height: auto; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,.08); border: 0; }
+.topic .hero { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; background: #f8fafc; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,.08); border: 0; }
 .rgallery { display: flex; gap: .6rem; margin-top: .8rem; }
-.rgallery a { flex: 1 1 0; min-width: 0; height: 120px; border-radius: 10px; overflow: hidden; transition: transform .2s; }
-.rgallery a:hover { transform: translateY(-3px); }
-.rgallery img { width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 10px; }
-.rgallery a:has(img[src$=".svg"]) { flex-grow: 2; }
-.rgallery a:has(img[src$=".svg"]) img { object-fit: contain; object-position: center; background: #f8fafc; }
-.rgallery a:only-child { height: auto; }
-.rgallery a:only-child img { height: auto; object-fit: contain; }
+.rgallery button { flex: 1 1 0; min-width: 0; height: 90px; padding: 0; border: 2px solid transparent; border-radius: 10px; overflow: hidden; background: #f8fafc; cursor: pointer; opacity: .65; transition: transform .2s, opacity .2s, border-color .2s; }
+.rgallery button:hover { transform: translateY(-3px); opacity: 1; }
+.rgallery button.on { opacity: 1; border-color: #8b5cf6; }
+.rgallery img { width: 100%; height: 100%; object-fit: cover; object-position: top; border: 0 !important; }
+.rgallery button:has(img[src$=".svg"]) img { object-fit: contain; object-position: center; }
 .topic figcaption { margin-top: .5rem; font-size: .78rem; color: var(--c-muted); }
 
 /* ---- Papers / Patents ---- */
@@ -288,7 +286,7 @@ h3 { font-size: 1.15rem; letter-spacing: -0.01em; }
   .member { padding: 1.1rem; gap: 1rem; }
   .member img { width: 76px; height: 76px; }
   .topic { padding: 2rem 0; }
-  .rgallery a { height: 90px; }
+  .rgallery button { height: 64px; }
   .covers img { height: 160px; }
   .gcard { padding: 1.2rem; }
   .band { margin-top: 2.5rem; padding: 2.5rem 0; }

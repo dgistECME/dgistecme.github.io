@@ -4,9 +4,6 @@ import r from '../data/research.yaml';
 import { img } from '../lib/img';
 ---
 <Base title="Research Interest" eyebrow="Research" heading="Five directions, one goal." sub="Materials, devices and AI methods that turn ambient motion into usable power.">
-  <Fragment slot="head">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/css/glightbox.min.css" />
-  </Fragment>
   <main class="wrap">
     {r.topics.map((t: any, i: number) => {
       const paras: string[] = t.body.split('\n\n');
@@ -15,13 +12,13 @@ import { img } from '../lib/img';
           <figure>
             <img class="hero" src={img(t.hero)} alt={t.title} width="1344" height="756" loading={i ? 'lazy' : undefined} />
             <div class="rgallery">
-              {t.gallery.map((g: any) => (
-                <a href={img(g.img)} class="glightbox" data-gallery={`topic-${i + 1}`} data-description={g.url ? `${g.caption} · <a href="${g.url}" target="_blank" rel="noopener">View paper ↗</a>` : g.caption}>
-                  <img src={img(g.img)} alt={g.caption} loading="lazy" />
-                </a>
+              {[{ img: t.hero, caption: 'Illustration generated with AI' }, ...t.gallery].map((g: any, k: number) => (
+                <button type="button" class={k ? undefined : 'on'} data-src={img(g.img)} data-cap={g.caption} data-url={g.url} aria-label={g.caption}>
+                  <img src={img(g.img)} alt="" loading="lazy" />
+                </button>
               ))}
             </div>
-            <figcaption>Illustration generated with AI · tiles from our papers, click to enlarge</figcaption>
+            <figcaption>Illustration generated with AI</figcaption>
           </figure>
           <div class="text">
             <h2>{t.title}</h2>
@@ -31,8 +28,18 @@ import { img } from '../lib/img';
       );
     })}
   </main>
-  <script is:inline src="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/js/glightbox.min.js"></script>
-  <script is:inline>GLightbox({ selector: '.glightbox' });</script>
+  <script is:inline>
+    // Clicking a tile swaps it into the big image above; caption follows.
+    document.querySelectorAll('.rgallery button').forEach((b) => b.addEventListener('click', () => {
+      const fig = b.closest('figure');
+      const hero = fig.querySelector('.hero');
+      const cap = fig.querySelector('figcaption');
+      hero.src = b.dataset.src;
+      cap.textContent = b.dataset.cap;
+      if (b.dataset.url) cap.insertAdjacentHTML('beforeend', ` · <a href="${b.dataset.url}" target="_blank" rel="noopener">View paper ↗</a>`);
+      fig.querySelectorAll('.rgallery button').forEach((x) => x.classList.toggle('on', x === b));
+    }));
+  </script>
   <script is:inline>
     // Images above the target load late and push it down: land on the topic again once they are in.
     if (location.hash) addEventListener('load', () => document.querySelector(location.hash)?.scrollIntoView({ behavior: 'instant' }));
