@@ -13,14 +13,14 @@ topics:
 - title: Synthesis of Functional Polymers
   hero: research-ai-2.webp
   gallery:
-  - img: research-poly-design.webp
-    caption: Molecular design of PDMS-TPU copolymers with fluorine groups
+  - img: research-ai-2b.webp
+    caption: Soft and hard segments of a stretchable copolymer (illustration generated with AI)
   - img: research-poly-stretchable.webp
     caption: Stretchable and transparent polymer film (up to 250% strain)
   - img: research-poly-wearable.webp
     caption: Wearable and attachable films on skin
-  - img: research-poly-biodegradable.webp
-    caption: Biodegradation of the polymer films over 28 days
+  - img: research-ai-2c.webp
+    caption: Biodegradable polymer films returning to nature (illustration generated with AI)
   body: We are synthesizing various functional polymers/nanocomposites for energy applications, including triboelectric nanogenerators, piezoelectric nanogenerators, and self-powered electronics, with high stretchability, wearability, attachability, transparency, biocompatibility, and biodegradability.
 - title: Synthesis of Bio-Piezoelectric Materials
   hero: research-ai-3.webp
