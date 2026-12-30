@@ -88,13 +88,21 @@ posts:
     alt: chick
 - year: 2026
   date: 2026.06.09
-  caption: NGPT 2026 학회
-  tags: null
+  caption: NGPT 2026 학회 — 류연경, Gerald Selasie Gbadam 학생의 Best Oral Award, 곽수정, 최다은 학생의 Best Poster Award 수상을 축하합니다!
+  tags: '#NGPT2026 #수상축하합니다🎉'
   images:
   - uri: 79f5b2_88f23812d8c54340956e8599da33f675~mv2.jpg
-    alt: ngpt`
+    alt: ngpt
   - uri: 79f5b2_124953e14b47496ab03b544da68c5ca9~mv2.jpg
     alt: ngpt
+  - uri: 260609-ngpt-award-1.webp
+    alt: NGPT 2026 Best Oral Award 류연경
+  - uri: 260609-ngpt-award-2.webp
+    alt: NGPT 2026 Best Oral Presentation Prize Gerald Selasie Gbadam
+  - uri: 260609-ngpt-award-3.webp
+    alt: NGPT 2026 Best Poster Presentation Prize 곽수정
+  - uri: 260609-ngpt-award-4.webp
+    alt: NGPT 2026 Best Poster Presentation Prize 최다은
 - year: 2026
   date: 2026.06.08
   caption: Simiao Niu, Ph.D 특별 세미나
